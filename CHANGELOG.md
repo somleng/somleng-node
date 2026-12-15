@@ -1,5 +1,22 @@
 # Changelog
 
+## [6.4.0](https://github.com/somleng/somleng-node/compare/v5.13.0...v6.4.0) (2026-12-15)
+
+
+### Features
+
+* bump twilio from 5.13.0 to 5.13.1 ([278821e](https://github.com/somleng/somleng-node/commit/278821e260af536477b84d115cf11ee820b769a7))
+* bump twilio from 5.13.1 to 6.0.0 ([e00bfcd](https://github.com/somleng/somleng-node/commit/e00bfcd997767fca10e021c11e899efcaf26813f))
+* bump twilio from 6.0.0 to 6.0.1 ([539df74](https://github.com/somleng/somleng-node/commit/539df74e4981792374514c4a04a2b149daa9bba0))
+* bump twilio from 6.0.1 to 6.0.2 ([896fbc2](https://github.com/somleng/somleng-node/commit/896fbc214c7be07f3db0d77ea4eb7752e41f3c2a))
+* bump twilio from 6.0.2 to 6.1.0 ([43ca978](https://github.com/somleng/somleng-node/commit/43ca9784826061af87375459d08a76b27bea62ca))
+* bump twilio from 6.1.0 to 6.1.1 ([e549069](https://github.com/somleng/somleng-node/commit/e5490695ce63d3a8ab582c5fe463ca276d55325e))
+* bump twilio from 6.1.1 to 6.1.2 ([fc62fdd](https://github.com/somleng/somleng-node/commit/fc62fdd83a1c8976306963af904c9582a9c20343))
+* bump twilio from 6.1.2 to 6.2.0 ([de5dd1e](https://github.com/somleng/somleng-node/commit/de5dd1ed6f7f6cf8910e32af2a666557563e15e0))
+* bump twilio from 6.2.0 to 6.3.0 ([31437b4](https://github.com/somleng/somleng-node/commit/31437b42e8a76c67e3f7ab28d7dfc7e826357124))
+* bump twilio from 6.3.0 to 6.3.1 ([bd8f5ad](https://github.com/somleng/somleng-node/commit/bd8f5ad5f46b69d7ee42553bc763b44dab3ddaab))
+* bump twilio from 6.3.1 to 6.4.0 ([0c5958e](https://github.com/somleng/somleng-node/commit/0c5958e0933a2a2e1b1ef6a433e91306456b2014))
+
 ## [5.13.0](https://github.com/somleng/somleng-node/compare/v5.12.2...v5.13.0) (2026-03-13)
 
 
