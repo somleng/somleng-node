@@ -45,10 +45,11 @@ describe("Somleng", () => {
 
   it("should be able to instantiate Somleng client with client opts", () => {
     const client = somleng(
-      "account-sid", "auth-token",
+      "account-sid",
+      "auth-token",
       {
         apiBaseUrl: "https://api.example.com",
-        verifyBaseUrl: "https://verify.example.com"
+        verifyBaseUrl: "https://verify.example.com",
       }
     );
 
@@ -65,12 +66,11 @@ describe("Somleng", () => {
       .basicAuth({ user: "account-sid", pass: "auth-token" })
       .reply(200, { sid: "phone-call-id-123" });
 
-    const somleng = new Somleng("account-sid", "auth-token")
+    const somleng = new Somleng("account-sid", "auth-token");
 
-    const promise = somleng.calls("phone-call-id-123").fetch();
-    promise.then(function (response) {
-      expect(response.sid).toEqual("phone-call-id-123");
-    }).finally(() => scope.done())
+    const response = await somleng.calls("phone-call-id-123").fetch();
+    expect(response.sid).toEqual("phone-call-id-123");
+    scope.done();
   });
 
   it("should be able to fetch a verification", async () => {
@@ -80,9 +80,11 @@ describe("Somleng", () => {
       .reply(200, { sid: "verification-sid" });
 
     const somleng = new Somleng("account-sid", "auth-token");
-    const promise = somleng.verify.v2.services("verification-service-sid").verifications("verification-sid").fetch();
-    promise.then(function (response) {
-      expect(response.sid).toEqual("verification-sid");
-    }).finally(() => scope.done())
+    const response = await somleng.verify.v2
+      .services("verification-service-sid")
+      .verifications("verification-sid")
+      .fetch();
+    expect(response.sid).toEqual("verification-sid");
+    scope.done();
   });
 });

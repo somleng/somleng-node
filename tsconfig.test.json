@@ -1,0 +1,12 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "rootDir": ".",
+    "types": ["node", "jest"],
+    "lib": ["es2018"]
+  },
+  "include": [
+    "src",
+    "test"
+  ]
+}

@@ -3,7 +3,10 @@
   "compilerOptions": {
     "rootDir": "src",
     "outDir": "./lib/",
+    "module": "commonjs",
     "declaration": true,
+    "skipLibCheck": true,
+    "types": ["node"]
   },
   "include": [
     "src"
