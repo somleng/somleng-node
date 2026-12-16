@@ -13,6 +13,11 @@ updates:
         dependency-type: "production"
       - dependency-name: "*"
         dependency-type: "development"
+    ignore:
+      - dependency-name: "nock"
+        versions: [">=14.0.0"]
+      - dependency-name: "typescript"
+        versions: [">=7.0.0"]
 
   - package-ecosystem: "github-actions"
     directory: "/"
