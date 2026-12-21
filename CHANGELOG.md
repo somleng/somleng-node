@@ -1,5 +1,12 @@
 # Changelog
 
+## [6.4.1](https://github.com/somleng/somleng-node/compare/v6.4.0...v6.4.1) (2026-12-21)
+
+
+### Features
+
+* bump twilio from 6.4.0 to 6.4.1 ([9777154](https://github.com/somleng/somleng-node/commit/977715463e497e0408f413466e012721a676b11a))
+
 ## [6.4.0](https://github.com/somleng/somleng-node/compare/v5.13.0...v6.4.0) (2026-12-15)
 
 
